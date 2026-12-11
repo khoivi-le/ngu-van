@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TƠ-ROA THỜI BÁO – Tiếng vọng lịch sử: Khám phá thành Troy huyền thoại</title>
+<meta name="description" content="TƠ-ROA THỜI BÁO – số đặc biệt về thành Troy, đời sống, trang phục và thế giới thần linh Hy Lạp cổ đại.">
+<meta name="author" content="Lê Hoài Khôi Vĩ">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lora:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1F3B64; --navy-dark:#142744; --brick:#B33A2B; --paper:#FAF7EF; --paper-2:#F1ECDD;
+  --ink:#1D2433; --muted:#566074; --line:#D9D2BF; --white:#fff;
+  --serif:"Lora", Georgia, "Times New Roman", serif;
+  --sans:"Be Vietnam Pro", Arial, Roboto, sans-serif;
+  --read:760px; --wide:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.75}
+img{max-width:100%;display:block}
+a{color:var(--navy)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+.wrap{max-width:var(--wide);margin:0 auto;padding:0 22px}
+.read{max-width:var(--read)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--white);padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* Header */
+header.site{position:sticky;top:0;z-index:50;background:var(--navy);color:var(--white);border-bottom:4px solid var(--brick)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--white);text-decoration:none}
+.brand svg{width:40px;height:40px;flex:none}
+.brand b{font-family:var(--serif);font-size:1.3rem;letter-spacing:.02em;line-height:1.1;display:block}
+.brand small{display:block;font-size:.76rem;opacity:.85;line-height:1.3}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px;flex-wrap:wrap}
+nav a{display:block;color:var(--white);text-decoration:none;padding:8px 12px;border-radius:4px;font-size:.93rem;font-weight:500}
+nav a:hover,nav a.on{background:rgba(255,255,255,.14)}
+nav a.on{box-shadow:inset 0 -3px 0 var(--brick)}
+.menu-btn{display:none;background:transparent;border:2px solid rgba(255,255,255,.7);color:var(--white);border-radius:6px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer}
+
+/* Hero */
+.hero{position:relative;color:var(--white);background:var(--navy-dark) url("https://commons.wikimedia.org/wiki/Special:FilePath/Walls%20of%20Troy%20(2).jpg?width=1600") center/cover no-repeat;min-height:560px;display:flex;align-items:flex-end}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,39,68,.35) 0%,rgba(20,39,68,.92) 100%)}
+.hero .wrap{position:relative;padding-top:90px;padding-bottom:56px}
+.issue{display:inline-block;background:var(--brick);padding:4px 14px;font-weight:600;font-size:.9rem;border-radius:3px}
+.hero h1{font-family:var(--serif);font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.08;margin:16px 0 8px}
+.hero .slogan{font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,2.6vw,1.6rem);margin:0 0 14px}
+.hero .sapo{max-width:640px;margin:0 0 26px;font-size:1.05rem}
+.btn{display:inline-block;background:var(--brick);color:var(--white);text-decoration:none;font-weight:600;padding:13px 26px;border-radius:6px;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn:hover{background:#962d20}
+.btn.ghost{background:transparent;border:2px solid var(--navy);color:var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:var(--white)}
+.hero-credit{position:absolute;right:14px;bottom:8px;z-index:2;font-size:.75rem;opacity:.9}
+.hero-credit a{color:var(--white)}
+
+/* Byline */
+.byline{background:var(--white);border-bottom:1px solid var(--line)}
+.byline .wrap{display:flex;flex-wrap:wrap;gap:6px 28px;padding-top:14px;padding-bottom:14px;font-size:.95rem;color:var(--muted)}
+.byline strong{color:var(--ink)}
+
+/* Sections */
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--paper-2)}
+.sec-head{margin-bottom:28px;border-left:6px solid var(--brick);padding-left:18px}
+.sec-head .tag{display:inline-block;color:var(--brick);font-weight:600;font-size:.92rem}
+.sec-head h2{font-family:var(--serif);color:var(--navy);font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:2px 0 0}
+h3{font-family:var(--serif);color:var(--brick);font-size:1.3rem;margin:1.6em 0 .4em}
+.lead{font-size:1.18rem;font-weight:500;color:var(--navy)}
+p{margin:0 0 1.1em}
+
+/* Featured */
+.featured{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:start}
+.main-story{background:var(--white);border:1px solid var(--line);border-top:5px solid var(--navy)}
+.main-story .body{padding:26px 28px}
+.main-story h3{margin-top:0;color:var(--navy);font-size:1.7rem;line-height:1.25}
+.side-stories{display:grid;gap:18px}
+.card{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--brick);padding:18px 20px;text-decoration:none;color:var(--ink);display:block}
+.card:hover{border-top-color:var(--navy);background:#fffdf7}
+.card h4{font-family:var(--serif);color:var(--navy);font-size:1.12rem;margin:0 0 6px;line-height:1.35}
+.card p{font-size:.95rem;margin:0;color:var(--muted)}
+.card .more{display:inline-block;margin-top:8px;color:var(--brick);font-weight:600;font-size:.92rem}
+
+/* Figures */
+figure{margin:0 0 1.6em}
+figure img{width:100%;height:auto;background:var(--paper-2);border:1px solid var(--line)}
+figcaption{font-size:.86rem;color:var(--muted);padding:8px 2px 0;line-height:1.55}
+figcaption b{color:var(--ink)}
+.img-fallback{background:var(--paper-2);border:2px dashed var(--line);padding:36px 18px;text-align:center;color:var(--muted);font-size:.9rem}
+
+/* Info boxes */
+.box{border:1px solid var(--line);background:var(--white);padding:18px 22px;margin:1.4em 0;border-left:6px solid var(--navy)}
+.box h4{margin:0 0 6px;font-family:var(--serif);color:var(--navy);font-size:1.1rem}
+.box.warn{border-left-color:var(--brick);background:#fff6f3}
+.box.warn h4{color:var(--brick)}
+.box ul{margin:0;padding-left:20px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+
+/* Map */
+.map-wrap{background:var(--white);border:1px solid var(--line);padding:14px}
+.map-wrap svg{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;margin:12px 0 0;padding:0;font-size:.9rem}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend i{display:inline-block;width:16px;height:16px}
+
+/* Life cards */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:24px 0}
+.tile{background:var(--white);border:1px solid var(--line);padding:18px;border-top:4px solid var(--navy)}
+.tile .ic{font-size:1.8rem;line-height:1;display:block;margin-bottom:6px}
+.tile h4{font-family:var(--serif);color:var(--navy);margin:0 0 4px;font-size:1.08rem}
+.tile p{font-size:.93rem;color:var(--muted);margin:0;line-height:1.6}
+
+/* Gods */
+.gods{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-top:22px}
+.god{background:var(--white);border:1px solid var(--line);border-bottom:5px solid var(--brick);padding:18px}
+.god .sym{font-size:1.9rem;display:block;line-height:1}
+.god h4{font-family:var(--serif);color:var(--navy);font-size:1.25rem;margin:8px 0 2px}
+.god p{margin:0;font-size:.95rem;color:var(--muted);line-height:1.55}
+
+/* Did you know */
+.dyk{background:var(--navy);color:var(--white);padding:26px 30px;border-radius:6px}
+.dyk h3{color:#FFD9D2;margin-top:0}
+.dyk ul{margin:0;padding-left:22px}
+.dyk li{margin-bottom:.6em}
+
+/* Audio + quiz */
+.player{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:var(--white);border:1px solid var(--line);border-left:6px solid var(--brick);padding:16px 20px;margin-bottom:26px}
+.player .btn{padding:9px 18px}
+.player label{display:flex;align-items:center;gap:8px;font-size:.92rem}
+.player .state{flex-basis:100%;font-size:.9rem;color:var(--muted);margin:0}
+.quiz{background:var(--white);border:1px solid var(--line);padding:26px 28px}
+.q-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:.92rem;margin-bottom:6px}
+.quiz h3{margin-top:4px;color:var(--navy)}
+.opts{display:grid;gap:10px;margin:16px 0}
+.opt{text-align:left;font:inherit;background:var(--paper);border:2px solid var(--line);padding:12px 16px;border-radius:6px;cursor:pointer;color:var(--ink)}
+.opt:hover:not(:disabled){border-color:var(--navy)}
+.opt:disabled{cursor:default}
+.opt.right{border-color:#1E6B3A;background:#E7F4EB}
+.opt.wrong{border-color:var(--brick);background:#FBE9E5}
+.fb{min-height:3em;margin:0 0 12px;font-weight:500}
+.progress{height:8px;background:var(--paper-2);border-radius:4px;overflow:hidden;margin-bottom:18px}
+.progress span{display:block;height:100%;width:0;background:var(--brick);transition:width .3s}
+.score{font-family:var(--serif);font-size:2.4rem;color:var(--navy);margin:0}
+
+/* Footer */
+footer{background:var(--navy-dark);color:#E6EBF3;padding:46px 0 26px;font-size:.93rem}
+footer a{color:#fff}
+footer h4{font-family:var(--serif);color:#fff;font-size:1.1rem;margin:0 0 8px}
+footer ul{margin:0;padding-left:18px}
+.foot-grid{display:grid;grid-template-columns:1.2fr 1.6fr 1fr;gap:34px}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);text-align:center}
+.top{position:fixed;right:18px;bottom:18px;z-index:60;width:48px;height:48px;border-radius:50%;border:0;background:var(--brick);color:#fff;font-size:1.3rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+.top.show{opacity:1;pointer-events:auto}
+
+/* Responsive */
+@media (max-width:960px){
+  .featured,.split,.foot-grid{grid-template-columns:1fr}
+  .grid4{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .menu-btn{display:block}
+  nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--navy);border-top:1px solid rgba(255,255,255,.25);padding:8px 22px 16px}
+  nav.open{display:block}
+  nav ul{flex-direction:column}
+  nav a{padding:12px 10px;font-size:1rem}
+  header.site{position:sticky}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .grid4{grid-template-columns:1fr}
+  .hero{min-height:480px}
+  section{padding:46px 0}
+  .main-story .body,.quiz{padding:20px 18px}
+  .brand small{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#noi-dung">Bỏ qua, đến nội dung chính</a>
+
+<header class="site" id="dau-trang">
+  <div class="wrap bar">
+    <a class="brand" href="#dau-trang" aria-label="TƠ-ROA THỜI BÁO – về đầu trang">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <rect width="48" height="48" rx="8" fill="#B33A2B"/>
+        <path d="M8 16h32L24 7z" fill="#FAF7EF"/>
+        <rect x="11" y="19" width="5" height="17" fill="#FAF7EF"/>
+        <rect x="21.5" y="19" width="5" height="17" fill="#FAF7EF"/>
+        <rect x="32" y="19" width="5" height="17" fill="#FAF7EF"/>
+        <rect x="8" y="38" width="32" height="3.5" fill="#FAF7EF"/>
+      </svg>
+      <span><b>TƠ-ROA THỜI BÁO</b><small>Số đặc biệt · Tiếng vọng lịch sử</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav id="mainNav" aria-label="Chuyên mục">
+      <ul>
+        <li><a href="#dau-trang">Trang chủ</a></li>
+        <li><a href="#thanh-troy">Thành Troy</a></li>
+        <li><a href="#ban-do">Bản đồ</a></li>
+        <li><a href="#doi-song">Đời sống</a></li>
+        <li><a href="#trang-phuc">Trang phục</a></li>
+        <li><a href="#than-thoai">Thần thoại</a></li>
+        <li><a href="#trac-nghiem">Trắc nghiệm</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="noi-dung">
+
+<!-- HERO -->
+<div class="hero" role="img" aria-label="Tường thành cổ của Troy tại Hisarlik, Thổ Nhĩ Kỳ">
+  <div class="wrap">
+    <span class="issue">Số đặc biệt</span>
+    <h1>TƠ-ROA THỜI BÁO</h1>
+    <p class="slogan">Tiếng vọng lịch sử – Khám phá thành Troy huyền thoại</p>
+    <p class="sapo">Từ bức tường đá cổ ở Hisarlik đến con ngựa gỗ trong truyền thuyết: một số báo kể lại Hy Lạp cổ đại bằng góc nhìn của học sinh.</p>
+    <a class="btn" href="#tin-noi-bat">Khám phá số báo</a>
+  </div>
+  <p class="hero-credit">Ảnh: Tường thành Troy VI · <a href="https://commons.wikimedia.org/wiki/File:Walls_of_Troy_(2).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</div>
+
+<div class="byline">
+  <div class="wrap">
+    <span>Tác giả: <strong>Lê Hoài Khôi Vĩ</strong></span>
+    <span>Ngày đăng: <time datetime="2026-12-11"><strong>11 tháng 12 năm 2026</strong></time></span>
+    <span>Dành cho học sinh, giáo viên và người yêu lịch sử – văn hóa</span>
+  </div>
+</div>
+
+<!-- TIN NỔI BẬT -->
+<section id="tin-noi-bat">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">Tin nổi bật</span><h2>Thành Troy và câu chuyện cuộc chiến huyền thoại</h2></div>
+    <div class="featured">
+      <article class="main-story" id="thanh-troy">
+        <figure style="margin:0">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Procession%20of%20the%20Trojan%20Horse%20in%20Troy%20by%20Giovanni%20Domenico%20Tiepolo.jpg?width=1100" alt="Tranh sơn dầu cảnh đám đông kéo con ngựa gỗ khổng lồ vào cổng thành Troy" loading="lazy">
+          <figcaption><b>Đoàn rước con ngựa gỗ vào thành Troy</b> – tranh của Giovanni Domenico Tiepolo (khoảng 1760), Phòng tranh Quốc gia London. Tranh vẽ theo truyền thuyết, không phải tư liệu lịch sử. Nguồn: <a href="https://commons.wikimedia.org/wiki/File:The_Procession_of_the_Trojan_Horse_in_Troy_by_Giovanni_Domenico_Tiepolo.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> (tranh thuộc phạm vi công cộng).</figcaption>
+        </figure>
+        <div class="body">
+          <h3>Hồ sơ thành Troy: khi truyền thuyết gặp khảo cổ</h3>
+          <p class="lead">Thành Troy là địa danh nổi tiếng trong truyền thuyết Hy Lạp cổ đại, gắn với cuộc chiến giữa người Hy Lạp và người Troy – được biết đến rộng rãi qua sử thi <em>Iliad</em> của Homer.</p>
+          <p>Theo truyền thuyết, cuộc chiến bắt nguồn từ việc hoàng tử Paris đưa Helen rời Sparta. Vua Menelaus tức giận, liên minh với các thủ lĩnh Hy Lạp để tiến đánh thành Troy. Câu chuyện nhắc đến những nhân vật nổi bật như Achilles và Hector.</p>
+          <p>Một chi tiết nổi tiếng là kế hoạch con ngựa gỗ, qua đó quân Hy Lạp được kể là đã tiến vào thành.</p>
+          <div class="box warn">
+            <h4>Lưu ý: truyền thuyết không phải sử liệu</h4>
+            <p style="margin:0">Câu chuyện con ngựa gỗ thuộc truyền thuyết và không nên được trình bày như sự kiện đã được xác minh hoàn toàn bằng sử liệu.</p>
+          </div>
+          <p style="margin:0"><a class="btn ghost" href="#ngua-go">Đọc bài về con ngựa gỗ</a></p>
+        </div>
+      </article>
+      <div class="side-stories">
+        <a class="card" href="#ban-do"><h4>Bản đồ Hy Lạp – Thành Troy</h4><p>Troy nằm ở đâu và vì sao vị trí gần eo biển Dardanelles lại quan trọng?</p><span class="more">Đọc bài</span></a>
+        <a class="card" href="#doi-song"><h4>Đời sống và phong tục</h4><p>Từ cánh đồng, xưởng thủ công đến lễ hội và thể thao của người Hy Lạp cổ đại.</p><span class="more">Đọc bài</span></a>
+        <a class="card" href="#than-thoai"><h4>Thế giới các vị thần</h4><p>Zeus, Athena, Apollo… những vị thần được cho là sống trên đỉnh Olympus.</p><span class="more">Đọc bài</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BẢN ĐỒ -->
+<section id="ban-do" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">Khám phá 1 · Bản đồ & địa lý</span><h2>Bản đồ Hy Lạp – Thành Troy</h2></div>
+    <div class="split">
+      <div class="read">
+        <p class="lead">Thành Troy cổ đại được xác định tại khu vực Hisarlik, thuộc tây bắc Thổ Nhĩ Kỳ ngày nay, gần eo biển Dardanelles.</p>
+        <p>Vị trí này có ý nghĩa địa lý do nằm gần tuyến giao thương nối khu vực biển Aegean với biển Đen.</p>
+        <div class="box">
+          <h4>Thông tin nhanh</h4>
+          <ul>
+            <li>Tây bắc Tiểu Á</li>
+            <li>Thổ Nhĩ Kỳ ngày nay</li>
+            <li>Gần eo biển Dardanelles</li>
+            <li>Có ý nghĩa chiến lược về giao thương và quân sự</li>
+          </ul>
+        </div>
+        <p style="font-size:.92rem;color:var(--muted)">Theo Wikipedia và Britannica, khu di tích Troy được UNESCO đưa vào danh sách Di sản Thế giới năm 1998.</p>
+      </div>
+      <figure class="map-wrap" style="margin:0">
+        <svg viewBox="0 0 800 520" role="img" aria-labelledby="mapT mapD">
+          <title id="mapT">Sơ đồ Hy Lạp, Tiểu Á, Troy và eo biển Dardanelles</title>
+          <desc id="mapD">Sơ đồ minh họa: bán đảo Hy Lạp ở bên trái, Tiểu Á ở bên phải, biển Aegean ở giữa. Troy nằm trên bờ Tiểu Á, gần eo biển Dardanelles dẫn lên biển Marmara và biển Đen. Đường nét đứt nối Sparta với Troy theo truyền thuyết.</desc>
+          <rect width="800" height="520" fill="#CFE0EE"/>
+          <!-- Europe / Greece (schematic) -->
+          <path d="M0 0H470V96L446 112L462 126L430 134L392 150L372 196L340 226L350 256L318 288L330 318L300 340L284 388L252 400L240 368L262 346L232 326L246 294L222 262L238 228L222 190L238 142L206 104L120 122L0 140Z" fill="#E9DFC0" stroke="#8C7F5A" stroke-width="2"/>
+          <!-- Peloponnese hint -->
+          <path d="M232 330L270 346L282 388L248 412L222 392L236 360Z" fill="#E9DFC0" stroke="#8C7F5A" stroke-width="2"/>
+          <!-- Anatolia (schematic) -->
+          <path d="M520 62L610 70L710 58L800 76V520H380L404 440L436 372L420 310L456 262L452 212L486 188L512 172L528 138L548 108Z" fill="#E4D2AE" stroke="#8C7F5A" stroke-width="2"/>
+          <!-- islands -->
+          <ellipse cx="402" cy="172" rx="17" ry="11" fill="#E9DFC0" stroke="#8C7F5A" stroke-width="2"/>
+          <ellipse cx="338" cy="470" rx="62" ry="14" fill="#E9DFC0" stroke="#8C7F5A" stroke-width="2"/>
+          <!-- Dardanelles highlight -->
+          <path d="M452 130L482 140L520 138" fill="none" stroke="#1F3B64" stroke-width="5" stroke-linecap="round"/>
+          <!-- route -->
+          <path d="M268 372C300 300 380 230 466 184" fill="none" stroke="#B33A2B" stroke-width="3" stroke-dasharray="9 7"/>
+          <!-- markers -->
+          <g>
+            <rect x="260" y="364" width="16" height="16" fill="#1F3B64" transform="rotate(45 268 372)"/>
+            <rect x="282" y="288" width="14" height="14" fill="#1F3B64" transform="rotate(45 289 295)"/>
+            <rect x="240" y="196" width="14" height="14" fill="#1F3B64" transform="rotate(45 247 203)"/>
+            <circle cx="470" cy="180" r="12" fill="#B33A2B" stroke="#fff" stroke-width="3"/>
+          </g>
+          <!-- labels -->
+          <g font-family="Be Vietnam Pro, Arial, sans-serif" font-size="16" fill="#1D2433">
+            <text x="280" y="392" font-weight="600">Sparta</text>
+            <text x="304" y="299" font-weight="600">Athens</text>
+            <text x="212" y="184" font-size="14">Núi Olympus</text>
+            <text x="490" y="170" font-weight="700" fill="#B33A2B" font-size="19">TROY (Hisarlik)</text>
+            <text x="492" y="196" font-size="14">Thổ Nhĩ Kỳ ngày nay</text>
+            <text x="548" y="132" font-size="14" font-weight="600" fill="#1F3B64">Eo biển Dardanelles</text>
+            <text x="480" y="48" font-size="14" fill="#1F3B64" font-style="italic">Biển Marmara</text>
+            <text x="620" y="40" font-size="16" fill="#1F3B64" font-style="italic">Biển Đen</text>
+            <text x="330" y="440" font-size="17" fill="#1F3B64" font-style="italic">Biển Aegean</text>
+            <text x="100" y="64" font-size="17" fill="#6B5F3E">HY LẠP · BALKAN</text>
+            <text x="590" y="300" font-size="17" fill="#6B5F3E">TIỂU Á (ANATOLIA)</text>
+            <text x="362" y="500" font-size="14" fill="#6B5F3E">Crete</text>
+            <text x="388" y="152" font-size="12">Lemnos</text>
+          </g>
+          <!-- north arrow -->
+          <g transform="translate(748 440)"><path d="M0 -34L11 0L0 -8L-11 0Z" fill="#1F3B64"/><text x="-6" y="22" font-family="Arial" font-size="16" font-weight="700" fill="#1F3B64">B</text></g>
+        </svg>
+        <ul class="legend" aria-label="Chú giải">
+          <li><i style="background:#B33A2B;border-radius:50%"></i>Troy / Hisarlik</li>
+          <li><i style="background:#1F3B64;transform:rotate(45deg) scale(.8)"></i>Địa danh Hy Lạp</li>
+          <li><i style="border-top:3px dashed #B33A2B;height:0;margin-top:8px"></i>Tuyến theo truyền thuyết: Paris đưa Helen từ Sparta đến Troy</li>
+          <li><i style="border-top:5px solid #1F3B64;height:0;margin-top:6px"></i>Eo biển Dardanelles</li>
+        </ul>
+        <figcaption><b>Infographic bản đồ</b> do nhóm tự vẽ, mang tính sơ đồ minh họa, không theo tỉ lệ. Vị trí Troy/Hisarlik và Dardanelles theo mô tả của <a href="https://www.britannica.com/place/Hisarlik" target="_blank" rel="noopener">Britannica</a> và <a href="https://en.wikipedia.org/wiki/Troy" target="_blank" rel="noopener">Wikipedia</a>.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ĐỜI SỐNG -->
+<section id="doi-song">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">Khám phá 2 · Đời sống & phong tục</span><h2>Đời sống và phong tục của người Hy Lạp cổ đại</h2></div>
+    <div class="split">
+      <div class="read">
+        <p class="lead">Người Hy Lạp cổ đại sinh sống bằng nông nghiệp, chăn nuôi, thủ công nghiệp, đánh bắt cá và buôn bán.</p>
+        <p>Họ tổ chức lễ hội, hoạt động thể thao và nghi lễ tôn giáo; đồng thời phát triển điêu khắc, kiến trúc, sân khấu và các câu chuyện thần thoại.</p>
+      </div>
+      <figure>
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amphora%20olive-gathering%20BM%20B226.jpg?width=600" alt="Hình vẽ đen trên bình gốm: những người trẻ dùng gậy đập cây ô liu để thu hoạch quả" loading="lazy" style="max-width:360px;margin:0 auto">
+        <figcaption><b>Thu hoạch ô liu</b> – hình vẽ trên bình amphora Attica của Họa sĩ Antimenes, khoảng 520 TCN, Bảo tàng Anh. Nguồn: <a href="https://commons.wikimedia.org/wiki/File:Amphora_olive-gathering_BM_B226.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> (phạm vi công cộng).</figcaption>
+      </figure>
+    </div>
+    <div class="grid4">
+      <div class="tile"><span class="ic" aria-hidden="true">🌾</span><h4>Nông nghiệp & chăn nuôi</h4><p>Trồng trọt và nuôi gia súc là nguồn sống chính.</p></div>
+      <div class="tile"><span class="ic" aria-hidden="true">🏺</span><h4>Thủ công nghiệp</h4><p>Làm đồ gốm, chế tác và nhiều nghề thủ công khác.</p></div>
+      <div class="tile"><span class="ic" aria-hidden="true">🐟</span><h4>Đánh bắt & buôn bán</h4><p>Đánh cá và trao đổi hàng hóa gắn với biển và các tuyến giao thương.</p></div>
+      <div class="tile"><span class="ic" aria-hidden="true">🏛️</span><h4>Lễ hội, thể thao, nghi lễ</h4><p>Cùng sự phát triển của điêu khắc, kiến trúc, sân khấu.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANG PHỤC -->
+<section id="trang-phuc" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">Khám phá 3 · Trang phục</span><h2>Trang phục Hy Lạp cổ đại</h2></div>
+    <div class="split">
+      <div class="read">
+        <p class="lead">Trang phục thường được làm từ vải lanh hoặc len.</p>
+        <p>Nam giới và nữ giới sử dụng những tấm vải quấn quanh cơ thể, tiêu biểu là <strong>chiton</strong> và <strong>himation</strong>. Kiểu dáng đơn giản, tạo sự thoải mái khi vận động và phù hợp với khí hậu Địa Trung Hải.</p>
+        <div class="grid4" style="grid-template-columns:1fr 1fr;margin:0">
+          <div class="tile"><h4>Chiton</h4><p>Tấm vải quấn quanh cơ thể, đơn giản, dễ vận động.</p></div>
+          <div class="tile"><h4>Himation</h4><p>Tấm vải quấn khoác bên ngoài, tiêu biểu của trang phục Hy Lạp.</p></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/ACMA%20679%20Kore%202.JPG?width=520" alt="Tượng đá cẩm thạch thiếu nữ Hy Lạp cổ mặc áo dài quấn vải" loading="lazy" style="max-width:340px;margin:0 auto">
+        <figcaption><b>Tượng “Peplos Kore”</b> (khoảng 530 TCN, Bảo tàng Acropolis, Athens) – minh họa lối mặc áo bằng vải quấn, gần với nhóm trang phục chiton/peplos. Ảnh: Marsyas, giấy phép CC BY-SA 2.5. Nguồn: <a href="https://commons.wikimedia.org/wiki/File:ACMA_679_Kore_2.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- THẦN THOẠI -->
+<section id="than-thoai">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">Khám phá 4 · Thế giới thần linh</span><h2>Thế giới các vị thần Hy Lạp</h2></div>
+    <div class="split">
+      <div class="read">
+        <p class="lead">Theo thần thoại Hy Lạp, nhiều vị thần được cho là sống trên đỉnh Olympus.</p>
+        <p>Dưới đây là một số vị thần tiêu biểu và lĩnh vực họ được cho là cai quản.</p>
+      </div>
+      <figure>
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apollo%20Belvedere.jpg?width=500" alt="Tượng đá cẩm thạch thần Apollo đứng, một tay duỗi ra" loading="lazy" style="max-width:300px;margin:0 auto">
+        <figcaption><b>Tượng Apollo Belvedere</b>, bản sao La Mã của tượng Hy Lạp, Bảo tàng Vatican. Nguồn: <a href="https://commons.wikimedia.org/wiki/File:Apollo_Belvedere.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> (xem trang tệp để biết tác giả và giấy phép).</figcaption>
+      </figure>
+    </div>
+    <div class="gods">
+      <div class="god"><span class="sym" aria-hidden="true">⚡</span><h4>Zeus</h4><p>Bầu trời và sấm sét</p></div>
+      <div class="god"><span class="sym" aria-hidden="true">💍</span><h4>Hera</h4><p>Hôn nhân và gia đình</p></div>
+      <div class="god"><span class="sym" aria-hidden="true">🦉</span><h4>Athena</h4><p>Trí tuệ và chiến tranh chính nghĩa</p></div>
+      <div class="god"><span class="sym" aria-hidden="true">🔱</span><h4>Poseidon</h4><p>Biển cả và động đất</p></div>
+      <div class="god"><span class="sym" aria-hidden="true">☀️</span><h4>Apollo</h4><p>Ánh sáng, nghệ thuật và tiên tri</p></div>
+      <div class="god"><span class="sym" aria-hidden="true">🌹</span><h4>Aphrodite</h4><p>Tình yêu và sắc đẹp</p></div>
+      <div class="god"><span class="sym" aria-hidden="true">🛡️</span><h4>Ares</h4><p>Chiến tranh</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- NGỰA GỖ -->
+<section id="ngua-go" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">Góc văn hóa</span><h2>Con ngựa gỗ thành Troy</h2></div>
+    <div class="read">
+      <p class="lead">Theo truyền thuyết, quân Hy Lạp để lại một con ngựa gỗ khổng lồ trước thành.</p>
+      <p>Người Troy đưa con ngựa vào thành mà không biết bên trong có binh lính ẩn nấp. Câu chuyện trở thành biểu tượng về sự mưu trí và lời cảnh báo trước những món quà tưởng như vô hại.</p>
+      <div class="box warn"><h4>Theo truyền thuyết</h4><p style="margin:0">Đây là chi tiết trong truyền thuyết, không phải sự kiện đã được xác minh hoàn toàn bằng sử liệu.</p></div>
+    </div>
+    <div class="dyk" id="ban-co-biet">
+      <h3>Bạn có biết?</h3>
+      <ul>
+        <li>Troy là một địa điểm khảo cổ có thật.</li>
+        <li>Câu chuyện về cuộc chiến thành Troy được biết đến qua các tác phẩm sử thi Hy Lạp.</li>
+        <li><em>Iliad</em> tập trung chủ yếu vào một giai đoạn trong cuộc chiến, không kể toàn bộ diễn biến.</li>
+        <li>Con ngựa gỗ là biểu tượng nổi tiếng trong truyền thuyết về sự sụp đổ của thành Troy.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TRẢI NGHIỆM -->
+<section id="trac-nghiem">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">Góc trải nghiệm</span><h2>Nghe thuyết minh và thử tài hiểu biết</h2></div>
+
+    <div class="player" role="group" aria-label="Thuyết minh bằng giọng đọc">
+      <strong>Nghe thuyết minh</strong>
+      <button class="btn" id="ttsPlay" type="button">Phát</button>
+      <button class="btn ghost" id="ttsStop" type="button">Dừng hẳn</button>
+      <label>Âm lượng <input id="ttsVol" type="range" min="0" max="1" step="0.1" value="0.8" aria-label="Âm lượng"></label>
+      <p class="state" id="ttsState" role="status">Âm thanh đang tắt. Bấm “Phát” để nghe phần tóm tắt số báo bằng giọng đọc của trình duyệt.</p>
+    </div>
+
+    <div class="quiz" id="quiz" aria-live="polite"></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>TƠ-ROA THỜI BÁO</h4>
+        <p>Nơi lịch sử được kể lại bằng góc nhìn sáng tạo của học sinh.</p>
+        <p style="margin:0">Tác giả: <strong>Lê Hoài Khôi Vĩ</strong><br>Ngày đăng: 11 tháng 12 năm 2026</p>
+      </div>
+      <div>
+        <h4>Nguồn tư liệu & bản quyền hình ảnh</h4>
+        <ul>
+          <li>Nội dung biên tập: tài liệu hồ sơ Tơ-roa Thời Báo do người đặt bài cung cấp.</li>
+          <li>Ảnh bìa “Walls of Troy (2)” – <a href="https://commons.wikimedia.org/wiki/File:Walls_of_Troy_(2).jpg" target="_blank" rel="noopener">Wikimedia Commons</a> (xem trang tệp để biết tác giả, giấy phép).</li>
+          <li>Tranh G. D. Tiepolo, <a href="https://commons.wikimedia.org/wiki/File:The_Procession_of_the_Trojan_Horse_in_Troy_by_Giovanni_Domenico_Tiepolo.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> – phạm vi công cộng.</li>
+          <li>Bình amphora thu hoạch ô liu, <a href="https://commons.wikimedia.org/wiki/File:Amphora_olive-gathering_BM_B226.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> – phạm vi công cộng.</li>
+          <li>Peplos Kore – ảnh Marsyas, <a href="https://commons.wikimedia.org/wiki/File:ACMA_679_Kore_2.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY-SA 2.5.</li>
+          <li>Apollo Belvedere – <a href="https://commons.wikimedia.org/wiki/File:Apollo_Belvedere.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</li>
+          <li>Tham khảo thêm: <a href="https://en.wikipedia.org/wiki/Troy" target="_blank" rel="noopener">Wikipedia – Troy</a>, <a href="https://www.britannica.com/place/Hisarlik" target="_blank" rel="noopener">Britannica – Hisarlik</a>.</li>
+          <li>Bản đồ infographic: nhóm tự vẽ.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Lời cảm ơn</h4>
+        <p>“Tìm hiểu quá khứ – Khám phá văn minh – Trân trọng giá trị lịch sử.”</p>
+        <p style="margin:0"><a href="#dau-trang">Quay lên đầu trang</a></p>
+      </div>
+    </div>
+    <p class="foot-bottom">© 2026 TƠ-ROA THỜI BÁO · Sản phẩm học tập, các thông tin về truyền thuyết được ghi rõ là truyền thuyết.</p>
+  </div>
+</footer>
+
+<button class="top" id="topBtn" type="button" aria-label="Quay lên đầu trang">↑</button>
+
+<script>
+(function(){
+  /* Menu mobile */
+  var btn=document.getElementById('menuBtn'), nav=document.getElementById('mainNav');
+  btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+
+  /* Nút lên đầu trang + mục đang đọc */
+  var top=document.getElementById('topBtn');
+  top.addEventListener('click',function(){window.scrollTo({top:0})});
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  var ids=links.map(function(a){return a.getAttribute('href').slice(1)});
+  function onScroll(){
+    top.classList.toggle('show',window.scrollY>600);
+    var cur='dau-trang',y=window.scrollY+120;
+    ids.forEach(function(id){var el=document.getElementById(id);if(el&&el.offsetTop<=y)cur=id});
+    links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur&&cur!=='dau-trang')});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* Ảnh lỗi -> khung thay thế có liên kết nguồn */
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('error',function(){
+      var d=document.createElement('div');d.className='img-fallback';d.setAttribute('role','img');d.setAttribute('aria-label',img.alt);
+      d.textContent='Ảnh chưa tải được (cần kết nối Internet). Xem ảnh theo liên kết nguồn bên dưới.';
+      img.replaceWith(d);
+    });
+  });
+
+  /* Thuyết minh bằng giọng đọc trình duyệt (mặc định tắt) */
+  var text='TƠ-ROA THỜI BÁO, số đặc biệt. Tiếng vọng lịch sử, khám phá thành Troy huyền thoại. '+
+   'Thành Troy là địa danh nổi tiếng trong truyền thuyết Hy Lạp cổ đại, gắn với cuộc chiến giữa người Hy Lạp và người Troy, được biết đến rộng rãi qua sử thi Iliad của Homer. '+
+   'Theo truyền thuyết, cuộc chiến bắt nguồn từ việc hoàng tử Paris đưa Helen rời Sparta. Câu chuyện con ngựa gỗ thuộc truyền thuyết và chưa được xác minh hoàn toàn bằng sử liệu. '+
+   'Thành Troy cổ đại được xác định tại khu vực Hisarlik, thuộc tây bắc Thổ Nhĩ Kỳ ngày nay, gần eo biển Dardanelles. '+
+   'Người Hy Lạp cổ đại sinh sống bằng nông nghiệp, chăn nuôi, thủ công nghiệp, đánh bắt cá và buôn bán. '+
+   'Trang phục tiêu biểu là chiton và himation. Nhiều vị thần được cho là sống trên đỉnh Olympus. '+
+   'Tìm hiểu quá khứ, khám phá văn minh, trân trọng giá trị lịch sử.';
+  var play=document.getElementById('ttsPlay'),stop=document.getElementById('ttsStop'),vol=document.getElementById('ttsVol'),st=document.getElementById('ttsState');
+  var tts=window.speechSynthesis, started=false;
+  if(!tts){play.disabled=stop.disabled=vol.disabled=true;st.textContent='Trình duyệt này không hỗ trợ giọng đọc. Bạn vẫn có thể đọc toàn bộ nội dung trên trang.';}
+  else{
+    play.addEventListener('click',function(){
+      if(!started){
+        var u=new SpeechSynthesisUtterance(text);u.lang='vi-VN';u.volume=+vol.value;u.rate=.95;
+        var v=tts.getVoices().filter(function(x){return /^vi/i.test(x.lang)})[0];if(v)u.voice=v;
+        u.onend=function(){started=false;play.textContent='Phát';st.textContent='Đã đọc xong.'};
+        tts.cancel();tts.speak(u);started=true;play.textContent='Tạm dừng';st.textContent='Đang đọc…';
+      }else if(tts.paused){tts.resume();play.textContent='Tạm dừng';st.textContent='Đang đọc…'}
+      else{tts.pause();play.textContent='Tiếp tục';st.textContent='Đã tạm dừng.'}
+    });
+    stop.addEventListener('click',function(){tts.cancel();started=false;play.textContent='Phát';st.textContent='Âm thanh đã dừng.'});
+    window.addEventListener('beforeunload',function(){tts.cancel()});
+    vol.addEventListener('input',function(){if(started){st.textContent='Âm lượng sẽ áp dụng từ lần phát tiếp theo.'}});
+  }
+
+  /* Trắc nghiệm */
+  var Q=[
+   {q:'Cuộc chiến thành Troy được biết đến rộng rãi qua sử thi nào?',o:['Iliad của Homer','Kinh Veda','Thần khúc','Sử ký'],a:0,e:'Theo bài báo, câu chuyện được biết đến rộng rãi qua sử thi Iliad của Homer.'},
+   {q:'Theo truyền thuyết, cuộc chiến bắt nguồn từ sự việc nào?',o:['Paris đưa Helen rời Sparta','Zeus ném sấm sét xuống Troy','Achilles bị thương ở gót chân','Athena xây thành Troy'],a:0,e:'Hoàng tử Paris đưa Helen rời Sparta, khiến vua Menelaus tức giận và liên minh với các thủ lĩnh Hy Lạp.'},
+   {q:'Thành Troy cổ đại được xác định ở khu vực nào?',o:['Hisarlik, tây bắc Thổ Nhĩ Kỳ','Đảo Crete','Đỉnh Olympus','Sparta'],a:0,e:'Troy được xác định tại Hisarlik, tây bắc Thổ Nhĩ Kỳ ngày nay, gần eo biển Dardanelles.'},
+   {q:'Hai loại trang phục tiêu biểu của người Hy Lạp cổ đại là gì?',o:['Chiton và himation','Kimono và hanbok','Áo dài và áo tứ thân','Toga và áo giáp sắt'],a:0,e:'Trang phục làm từ vải lanh hoặc len, tiêu biểu là chiton và himation.'},
+   {q:'Vị thần nào gắn với trí tuệ và chiến tranh chính nghĩa?',o:['Athena','Ares','Poseidon','Aphrodite'],a:0,e:'Athena – trí tuệ và chiến tranh chính nghĩa. Ares gắn với chiến tranh nói chung.'},
+   {q:'Poseidon được cho là cai quản lĩnh vực nào?',o:['Biển cả và động đất','Tình yêu và sắc đẹp','Ánh sáng và tiên tri','Hôn nhân và gia đình'],a:0,e:'Poseidon – biển cả và động đất.'},
+   {q:'Câu chuyện con ngựa gỗ nên được trình bày như thế nào?',o:['Là truyền thuyết, chưa xác minh hoàn toàn bằng sử liệu','Là sự kiện lịch sử đã được chứng minh','Là bản tin khảo cổ mới nhất','Là tài liệu của người Hy Lạp về nông nghiệp'],a:0,e:'Con ngựa gỗ thuộc truyền thuyết và không nên trình bày như sự kiện đã được xác minh hoàn toàn.'}
+  ];
+  var box=document.getElementById('quiz'),i=0,score=0,locked=false;
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function render(){
+    if(i>=Q.length){
+      var msg=score>=6?'Xuất sắc! Bạn là nhà sử học nhí của số báo.':score>=4?'Khá tốt! Hãy đọc lại vài mục để hoàn thiện.':'Hãy đọc lại các bài và thử lần nữa nhé.';
+      box.innerHTML='<div class="progress"><span style="width:100%"></span></div><h3>Kết quả của bạn</h3><p class="score">'+score+' / '+Q.length+' câu đúng</p><p>'+msg+'</p><button class="btn" id="again" type="button">Làm lại</button>';
+      document.getElementById('again').onclick=function(){i=0;score=0;render()};return;
+    }
+    var c=Q[i];locked=false;
+    box.innerHTML='<div class="progress"><span style="width:'+(i/Q.length*100)+'%"></span></div>'+
+      '<div class="q-meta"><span>Câu '+(i+1)+' / '+Q.length+'</span><span>Đúng: '+score+'</span></div>'+
+      '<h3>'+esc(c.q)+'</h3><div class="opts" role="group" aria-label="Các đáp án">'+
+      c.o.map(function(t,k){return '<button type="button" class="opt" data-k="'+k+'">'+String.fromCharCode(65+k)+'. '+esc(t)+'</button>'}).join('')+
+      '</div><p class="fb" id="fb"></p><div id="nx"></div>';
+    box.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){pick(+b.dataset.k)})});
+  }
+  function pick(k){
+    if(locked)return;locked=true;var c=Q[i],fb=document.getElementById('fb');
+    box.querySelectorAll('.opt').forEach(function(b){
+      var n=+b.dataset.k;b.disabled=true;
+      if(n===c.a){b.classList.add('right');b.insertAdjacentHTML('beforeend',' <strong>✔ Đáp án đúng</strong>')}
+      else if(n===k){b.classList.add('wrong');b.insertAdjacentHTML('beforeend',' <strong>✘ Chưa đúng</strong>')}
+    });
+    if(k===c.a){score++;fb.textContent='✔ Chính xác! '+c.e}else{fb.textContent='✘ Chưa đúng. '+c.e}
+    var nx=document.getElementById('nx');nx.innerHTML='<button class="btn" type="button" id="next">'+(i===Q.length-1?'Xem kết quả':'Câu tiếp theo')+'</button>';
+    document.getElementById('next').onclick=function(){i++;render()};
+  }
+  render();
+})();
+</script>
+</body>
+</html>
